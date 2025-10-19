@@ -1,0 +1,3 @@
+C:/Users/baber/CLionProjects/dz14.06/cmake-build-debug/CMakeFiles/dz14_06.dir
+C:/Users/baber/CLionProjects/dz14.06/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/baber/CLionProjects/dz14.06/cmake-build-debug/CMakeFiles/rebuild_cache.dir
